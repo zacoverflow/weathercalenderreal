@@ -9,209 +9,207 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:weather-20261211@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:17-26° | Wind up to 22 km/h NE | Rain 0%
-DESCRIPTION:Mosman: Overcast\nTemp 17° to 26°\nWind up to 22 km/h NE\, gu
- sts up to 50 km/h\nRain 0%\n\nThrough the day:\n06:00  17°  wind 6 WNW (g
- ust 10)  rain 0% 0.0mm\n09:00  24°  wind 3 NE (gust 14)  rain 0% 0.0mm\n1
- 2:00  26°  wind 15 ENE (gust 39)  rain 0% 0.0mm\n15:00  26°  wind 19 ENE
-  (gust 45)  rain 0% 0.0mm\n18:00  24°  wind 20 NE (gust 50)  rain 0% 0.0m
- m\n21:00  22°  wind 9 ENE (gust 25)  rain 0% 0.0mm\n\nData: Open-Meteo.co
- m
+SUMMARY:17-26° | Wind up to 21 km/h NE | Rain 0%
+DESCRIPTION:Mosman: Overcast\nTemp 17° to 26°\nWind up to 21 km/h NE\, gu
+ sts up to 48 km/h\nRain 0%\n\nThrough the day:\n06:00  17°  wind 6 WNW (g
+ ust 10)  rain 0% 0.0mm\n09:00  24°  wind 2 ENE (gust 13)  rain 0% 0.0mm\n
+ 12:00  26°  wind 14 E (gust 37)  rain 0% 0.0mm\n15:00  26°  wind 18 ENE 
+ (gust 45)  rain 0% 0.0mm\n18:00  24°  wind 19 NE (gust 47)  rain 0% 0.0mm
+ \n21:00  22°  wind 9 ENE (gust 23)  rain 0% 0.0mm\n\nData: Open-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261212@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:21-27° | Wind up to 20 km/h ENE | Rain 10% (0.2 mm)
-DESCRIPTION:Mosman: Light drizzle\nTemp 21° to 27°\nWind up to 20 km/h EN
- E\, gusts up to 46 km/h\nRain 10% (0.2 mm)\n\nThrough the day:\n06:00  21
- °  wind 8 SSW (gust 20)  rain 0% 0.0mm\n09:00  24°  wind 4 ESE (gust 16)
-   rain 5% 0.0mm\n12:00  26°  wind 13 ENE (gust 35)  rain 8% 0.0mm\n15:00 
-  26°  wind 18 ENE (gust 45)  rain 2% 0.0mm\n18:00  25°  wind 20 NE (gust
-  46)  rain 3% 0.0mm\n21:00  23°  wind 12 NE (gust 31)  rain 0% 0.0mm\n\nD
- ata: Open-Meteo.com
+SUMMARY:20-26° | Wind up to 20 km/h ENE | Rain 8% (0.5 mm)
+DESCRIPTION:Mosman: Light drizzle\nTemp 20° to 26°\nWind up to 20 km/h EN
+ E\, gusts up to 45 km/h\nRain 8% (0.5 mm)\n\nThrough the day:\n06:00  21°
+   wind 7 S (gust 18)  rain 0% 0.0mm\n09:00  24°  wind 5 ESE (gust 18)  ra
+ in 4% 0.1mm\n12:00  26°  wind 12 E (gust 34)  rain 6% 0.0mm\n15:00  26° 
+  wind 18 ENE (gust 42)  rain 1% 0.1mm\n18:00  25°  wind 19 NE (gust 45)  
+ rain 5% 0.0mm\n21:00  23°  wind 13 NE (gust 31)  rain 0% 0.0mm\n\nData: O
+ pen-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261213@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:22-30° | Wind up to 18 km/h NE | Rain 2%
-DESCRIPTION:Mosman: Fog\nTemp 22° to 30°\nWind up to 18 km/h NE\, gusts u
- p to 35 km/h\nRain 2%\n\nThrough the day:\n06:00  22°  wind 1 E (gust 6) 
-  rain 0% 0.0mm\n09:00  26°  wind 2 NNW (gust 13)  rain 0% 0.0mm\n12:00  3
- 0°  wind 10 E (gust 30)  rain 0% 0.0mm\n15:00  30°  wind 10 ENE (gust 30
- )  rain 1% 0.0mm\n18:00  28°  wind 14 NE (gust 33)  rain 2% 0.0mm\n21:00 
-  24°  wind 18 NNE (gust 35)  rain 0% 0.0mm\n\nData: Open-Meteo.com
+SUMMARY:23-30° | Wind up to 17 km/h NE | Rain 2%
+DESCRIPTION:Mosman: Fog\nTemp 23° to 30°\nWind up to 17 km/h NE\, gusts u
+ p to 36 km/h\nRain 2%\n\nThrough the day:\n06:00  23°  wind 1 SSW (gust 5
+ )  rain 0% 0.0mm\n09:00  26°  wind 2 NNE (gust 13)  rain 0% 0.0mm\n12:00 
+  29°  wind 12 E (gust 32)  rain 0% 0.0mm\n15:00  29°  wind 10 ENE (gust 
+ 34)  rain 1% 0.0mm\n18:00  27°  wind 14 NE (gust 35)  rain 2% 0.0mm\n21:0
+ 0  24°  wind 14 NNE (gust 35)  rain 0% 0.0mm\n\nData: Open-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261214@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:21-40° | Wind up to 22 km/h NW | Rain 56% (1.3 mm)
-DESCRIPTION:Mosman: Heavy drizzle\nTemp 21° to 40°\nWind up to 22 km/h NW
- \, gusts up to 59 km/h\nRain 56% (1.3 mm)\n\nThrough the day:\n06:00  27°
-   wind 15 NW (gust 30)  rain 0% 0.0mm\n09:00  34°  wind 19 NW (gust 41)  
- rain 0% 0.0mm\n12:00  40°  wind 19 WNW (gust 53)  rain 5% 0.0mm\n15:00  3
- 3°  wind 2 ESE (gust 59)  rain 31% 1.0mm\n18:00  29°  wind 18 NNW (gust 
- 56)  rain 56% 0.0mm\n21:00  26°  wind 9 WSW (gust 52)  rain 39% 0.0mm\n\n
- Data: Open-Meteo.com
+SUMMARY:21-40° | Wind up to 25 km/h NW | Rain 76% (2.2 mm)
+DESCRIPTION:Mosman: Drizzle\nTemp 21° to 40°\nWind up to 25 km/h NW\, gus
+ ts up to 64 km/h\nRain 76% (2.2 mm)\n\nThrough the day:\n06:00  23°  wind
+  10 NNW (gust 17)  rain 0% 0.0mm\n09:00  33°  wind 20 NW (gust 42)  rain 
+ 0% 0.0mm\n12:00  40°  wind 22 WNW (gust 55)  rain 13% 0.0mm\n15:00  37° 
+  wind 7 NE (gust 36)  rain 60% 0.0mm\n18:00  29°  wind 17 NE (gust 39)  r
+ ain 74% 0.0mm\n21:00  25°  wind 9 W (gust 42)  rain 41% 0.3mm\n\nData: Op
+ en-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261215@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:20-27° | Wind up to 22 km/h SE | Rain 42% (0.6 mm)
-DESCRIPTION:Mosman: Light drizzle\nTemp 20° to 27°\nWind up to 22 km/h SE
- \, gusts up to 49 km/h\nRain 42% (0.6 mm)\n\nThrough the day:\n06:00  21°
-   wind 8 SSW (gust 27)  rain 0% 0.0mm\n09:00  23°  wind 5 SSE (gust 20)  
- rain 1% 0.0mm\n12:00  26°  wind 12 E (gust 32)  rain 6% 0.0mm\n15:00  27
- °  wind 15 ENE (gust 41)  rain 21% 0.1mm\n18:00  25°  wind 13 NE (gust 4
- 0)  rain 42% 0.1mm\n21:00  23°  wind 6 E (gust 28)  rain 32% 0.0mm\n\nDat
- a: Open-Meteo.com
+SUMMARY:20-27° | Wind up to 18 km/h SE | Rain 26% (0.6 mm)
+DESCRIPTION:Mosman: Light drizzle\nTemp 20° to 27°\nWind up to 18 km/h SE
+ \, gusts up to 39 km/h\nRain 26% (0.6 mm)\n\nThrough the day:\n06:00  21°
+   wind 11 S (gust 33)  rain 0% 0.0mm\n09:00  24°  wind 6 SSE (gust 22)  r
+ ain 0% 0.0mm\n12:00  27°  wind 9 E (gust 27)  rain 0% 0.0mm\n15:00  27° 
+  wind 12 ENE (gust 39)  rain 9% 0.1mm\n18:00  26°  wind 9 NE (gust 34)  r
+ ain 26% 0.1mm\n21:00  23°  wind 7 E (gust 28)  rain 21% 0.0mm\n\nData: Op
+ en-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261216@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:20-25° | Wind up to 19 km/h SSE | Rain 71% (2.1 mm)
-DESCRIPTION:Mosman: Light drizzle\nTemp 20° to 25°\nWind up to 19 km/h SS
- E\, gusts up to 43 km/h\nRain 71% (2.1 mm)\n\nThrough the day:\n06:00  22
- °  wind 14 S (gust 29)  rain 25% 0.1mm\n09:00  22°  wind 19 SSE (gust 42
- )  rain 52% 0.2mm\n12:00  24°  wind 16 SSE (gust 42)  rain 71% 0.0mm\n15:
- 00  24°  wind 16 SE (gust 40)  rain 54% 0.1mm\n18:00  23°  wind 18 SE (g
- ust 43)  rain 39% 0.1mm\n21:00  22°  wind 15 ESE (gust 40)  rain 37% 0.2m
- m\n\nData: Open-Meteo.com
+SUMMARY:21-25° | Wind up to 16 km/h SSE | Rain 65% (3.0 mm)
+DESCRIPTION:Mosman: Light drizzle\nTemp 21° to 25°\nWind up to 16 km/h SS
+ E\, gusts up to 40 km/h\nRain 65% (3.0 mm)\n\nThrough the day:\n06:00  22
+ °  wind 16 S (gust 34)  rain 15% 0.1mm\n09:00  23°  wind 14 SSE (gust 35
+ )  rain 33% 0.2mm\n12:00  24°  wind 14 SSE (gust 37)  rain 57% 0.1mm\n15:
+ 00  25°  wind 15 SE (gust 38)  rain 53% 0.0mm\n18:00  24°  wind 15 ESE (
+ gust 39)  rain 65% 0.3mm\n21:00  22°  wind 15 ESE (gust 38)  rain 58% 0.2
+ mm\n\nData: Open-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261217@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:20-24° | Wind up to 13 km/h E | Rain 32% (3.0 mm)
+SUMMARY:20-24° | Wind up to 13 km/h E | Rain 48% (2.4 mm)
 DESCRIPTION:Mosman: Light drizzle\nTemp 20° to 24°\nWind up to 13 km/h E\
- , gusts up to 37 km/h\nRain 32% (3.0 mm)\n\nThrough the day:\n06:00  20° 
-  wind 4 SSE (gust 24)  rain 15% 0.1mm\n09:00  22°  wind 8 SE (gust 25)  r
- ain 14% 0.1mm\n12:00  23°  wind 12 ESE (gust 29)  rain 13% 0.3mm\n15:00  
- 23°  wind 13 E (gust 35)  rain 11% 0.3mm\n18:00  23°  wind 13 ENE (gust 
- 37)  rain 9% 0.0mm\n21:00  21°  wind 10 NE (gust 35)  rain 8% 0.0mm\n\nDa
- ta: Open-Meteo.com
+ , gusts up to 37 km/h\nRain 48% (2.4 mm)\n\nThrough the day:\n06:00  20° 
+  wind 4 SSE (gust 24)  rain 39% 0.1mm\n09:00  22°  wind 8 SE (gust 25)  r
+ ain 42% 0.1mm\n12:00  23°  wind 12 ESE (gust 29)  rain 41% 0.3mm\n15:00  
+ 23°  wind 13 E (gust 35)  rain 33% 0.3mm\n18:00  23°  wind 13 ENE (gust 
+ 37)  rain 23% 0.0mm\n21:00  21°  wind 10 NE (gust 35)  rain 13% 0.0mm\n\n
+ Data: Open-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261218@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:19-24° | Wind up to 16 km/h E | Rain 42% (0.6 mm)
+SUMMARY:19-24° | Wind up to 16 km/h E | Rain 43% (0.6 mm)
 DESCRIPTION:Mosman: Light drizzle\nTemp 19° to 24°\nWind up to 16 km/h E\
- , gusts up to 41 km/h\nRain 42% (0.6 mm)\n\nThrough the day:\n06:00  20° 
-  wind 4 E (gust 17)  rain 22% 0.1mm\n09:00  22°  wind 11 ESE (gust 28)  r
- ain 35% 0.1mm\n12:00  24°  wind 15 ESE (gust 37)  rain 42% 0.0mm\n15:00  
- 24°  wind 16 ESE (gust 40)  rain 39% 0.0mm\n18:00  23°  wind 16 E (gust 
- 40)  rain 34% 0.0mm\n21:00  23°  wind 13 ESE (gust 40)  rain 32% 0.0mm\n\
+ , gusts up to 41 km/h\nRain 43% (0.6 mm)\n\nThrough the day:\n06:00  20° 
+  wind 4 E (gust 17)  rain 13% 0.1mm\n09:00  22°  wind 11 ESE (gust 28)  r
+ ain 22% 0.1mm\n12:00  24°  wind 15 ESE (gust 37)  rain 32% 0.0mm\n15:00  
+ 24°  wind 16 ESE (gust 40)  rain 40% 0.0mm\n18:00  23°  wind 16 E (gust 
+ 40)  rain 42% 0.0mm\n21:00  23°  wind 13 ESE (gust 40)  rain 36% 0.0mm\n\
  nData: Open-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261219@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:18-25° | Wind up to 15 km/h E | Rain 33%
 DESCRIPTION:Mosman: Overcast\nTemp 18° to 25°\nWind up to 15 km/h E\, gus
  ts up to 40 km/h\nRain 33%\n\nThrough the day:\n06:00  19°  wind 2 ENE (g
- ust 20)  rain 30% 0.0mm\n09:00  23°  wind 8 ESE (gust 27)  rain 27% 0.0mm
- \n12:00  25°  wind 13 E (gust 33)  rain 26% 0.0mm\n15:00  24°  wind 15 E
-  (gust 38)  rain 32% 0.0mm\n18:00  23°  wind 14 ENE (gust 40)  rain 31% 0
- .0mm\n21:00  22°  wind 11 NE (gust 38)  rain 21% 0.0mm\n\nData: Open-Mete
+ ust 20)  rain 30% 0.0mm\n09:00  23°  wind 8 ESE (gust 27)  rain 32% 0.0mm
+ \n12:00  25°  wind 13 E (gust 33)  rain 32% 0.0mm\n15:00  24°  wind 15 E
+  (gust 38)  rain 29% 0.0mm\n18:00  23°  wind 14 ENE (gust 40)  rain 23% 0
+ .0mm\n21:00  22°  wind 11 NE (gust 38)  rain 17% 0.0mm\n\nData: Open-Mete
  o.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261220@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:18-26° | Wind up to 17 km/h NE | Rain 30% (1.8 mm)
+SUMMARY:18-26° | Wind up to 17 km/h NE | Rain 25% (1.8 mm)
 DESCRIPTION:Mosman: Light drizzle\nTemp 18° to 26°\nWind up to 17 km/h NE
- \, gusts up to 41 km/h\nRain 30% (1.8 mm)\n\nThrough the day:\n06:00  19°
-   wind 5 WNW (gust 18)  rain 30% 0.0mm\n09:00  22°  wind 6 NNE (gust 22) 
-  rain 30% 0.0mm\n12:00  24°  wind 12 NE (gust 27)  rain 29% 0.3mm\n15:00 
-  24°  wind 16 NE (gust 35)  rain 27% 0.3mm\n18:00  24°  wind 16 NE (gust
-  40)  rain 22% 0.0mm\n21:00  22°  wind 11 NE (gust 41)  rain 13% 0.0mm\n\
+ \, gusts up to 41 km/h\nRain 25% (1.8 mm)\n\nThrough the day:\n06:00  19°
+   wind 5 WNW (gust 18)  rain 21% 0.0mm\n09:00  22°  wind 6 NNE (gust 22) 
+  rain 24% 0.0mm\n12:00  24°  wind 12 NE (gust 27)  rain 25% 0.3mm\n15:00 
+  24°  wind 16 NE (gust 35)  rain 23% 0.3mm\n18:00  24°  wind 16 NE (gust
+  40)  rain 18% 0.0mm\n21:00  22°  wind 11 NE (gust 41)  rain 10% 0.0mm\n\
  nData: Open-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261221@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:19-26° | Wind up to 17 km/h ENE | Rain 13% (1.2 mm)
+SUMMARY:19-26° | Wind up to 17 km/h ENE | Rain 14% (1.2 mm)
 DESCRIPTION:Mosman: Light drizzle\nTemp 19° to 26°\nWind up to 17 km/h EN
- E\, gusts up to 42 km/h\nRain 13% (1.2 mm)\n\nThrough the day:\n06:00  20
- °  wind 2 ESE (gust 15)  rain 9% 0.1mm\n09:00  24°  wind 8 ENE (gust 24)
-   rain 11% 0.1mm\n12:00  25°  wind 13 ENE (gust 33)  rain 12% 0.0mm\n15:0
- 0  25°  wind 17 ENE (gust 38)  rain 13% 0.0mm\n18:00  24°  wind 17 ENE (
- gust 42)  rain 11% 0.0mm\n21:00  23°  wind 15 NE (gust 42)  rain 9% 0.0mm
- \n\nData: Open-Meteo.com
+ E\, gusts up to 42 km/h\nRain 14% (1.2 mm)\n\nThrough the day:\n06:00  20
+ °  wind 2 ESE (gust 15)  rain 13% 0.1mm\n09:00  24°  wind 8 ENE (gust 24
+ )  rain 14% 0.1mm\n12:00  25°  wind 13 ENE (gust 33)  rain 13% 0.0mm\n15:
+ 00  25°  wind 17 ENE (gust 38)  rain 9% 0.0mm\n18:00  24°  wind 17 ENE (
+ gust 42)  rain 5% 0.0mm\n21:00  23°  wind 15 NE (gust 42)  rain 2% 0.0mm\
+ n\nData: Open-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261222@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:19-30° | Wind up to 20 km/h NNE | Rain 8%
 DESCRIPTION:Mosman: Clear\nTemp 19° to 30°\nWind up to 20 km/h NNE\, gust
  s up to 49 km/h\nRain 8%\n\nThrough the day:\n06:00  20°  wind 8 N (gust 
- 27)  rain 5% 0.0mm\n09:00  25°  wind 10 NE (gust 30)  rain 3% 0.0mm\n12:0
- 0  29°  wind 14 NE (gust 35)  rain 2% 0.0mm\n15:00  29°  wind 19 NE (gus
- t 43)  rain 3% 0.0mm\n18:00  28°  wind 20 NE (gust 48)  rain 4% 0.0mm\n21
- :00  26°  wind 16 NNE (gust 48)  rain 4% 0.0mm\n\nData: Open-Meteo.com
+ 27)  rain 4% 0.0mm\n09:00  25°  wind 10 NE (gust 30)  rain 4% 0.0mm\n12:0
+ 0  29°  wind 14 NE (gust 35)  rain 4% 0.0mm\n15:00  29°  wind 19 NE (gus
+ t 43)  rain 5% 0.0mm\n18:00  28°  wind 20 NE (gust 48)  rain 7% 0.0mm\n21
+ :00  26°  wind 16 NNE (gust 48)  rain 8% 0.0mm\n\nData: Open-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261223@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:22-36° | Wind up to 20 km/h NNE | Rain 12%
+SUMMARY:22-36° | Wind up to 20 km/h NNE | Rain 8%
 DESCRIPTION:Mosman: Clear\nTemp 22° to 36°\nWind up to 20 km/h NNE\, gust
- s up to 44 km/h\nRain 12%\n\nThrough the day:\n06:00  24°  wind 5 NNW (gu
- st 24)  rain 4% 0.0mm\n09:00  32°  wind 2 NE (gust 17)  rain 4% 0.0mm\n12
- :00  36°  wind 5 ENE (gust 19)  rain 5% 0.0mm\n15:00  34°  wind 12 NE (g
- ust 32)  rain 10% 0.0mm\n18:00  32°  wind 17 NE (gust 41)  rain 12% 0.0mm
- \n21:00  29°  wind 20 NNE (gust 40)  rain 9% 0.0mm\n\nData: Open-Meteo.co
- m
+ s up to 44 km/h\nRain 8%\n\nThrough the day:\n06:00  24°  wind 5 NNW (gus
+ t 24)  rain 2% 0.0mm\n09:00  32°  wind 2 NE (gust 17)  rain 5% 0.0mm\n12:
+ 00  36°  wind 5 ENE (gust 19)  rain 6% 0.0mm\n15:00  34°  wind 12 NE (gu
+ st 32)  rain 7% 0.0mm\n18:00  32°  wind 17 NE (gust 41)  rain 8% 0.0mm\n2
+ 1:00  29°  wind 20 NNE (gust 40)  rain 7% 0.0mm\n\nData: Open-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:weather-20261224@mosman-weather-calendar
-DTSTAMP:20261210T194238Z
+DTSTAMP:20261211T015510Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:21-36° | Wind up to 18 km/h NE | Rain 20%
+SUMMARY:21-36° | Wind up to 18 km/h NE | Rain 12%
 DESCRIPTION:Mosman: Clear\nTemp 21° to 36°\nWind up to 18 km/h NE\, gusts
-  up to 45 km/h\nRain 20%\n\nThrough the day:\n06:00  24°  wind 6 NNE (gus
- t 36)  rain 10% 0.0mm\n09:00  32°  wind 4 E (gust 25)  rain 11% 0.0mm\n12
- :00  35°  wind 7 E (gust 23)  rain 13% 0.0mm\n15:00  33°  wind 15 NE (gu
- st 35)  rain 18% 0.0mm\n18:00  30°  wind 17 NE (gust 43)  rain 20% 0.0mm\
- n21:00  26°  wind 11 NE (gust 45)  rain 18% 0.0mm\n\nData: Open-Meteo.com
+  up to 45 km/h\nRain 12%\n\nThrough the day:\n06:00  24°  wind 6 NNE (gus
+ t 36)  rain 6% 0.0mm\n09:00  32°  wind 4 E (gust 25)  rain 7% 0.0mm\n12:0
+ 0  35°  wind 7 E (gust 23)  rain 9% 0.0mm\n15:00  33°  wind 15 NE (gust 
+ 35)  rain 12% 0.0mm\n18:00  30°  wind 17 NE (gust 43)  rain 11% 0.0mm\n21
+ :00  26°  wind 11 NE (gust 45)  rain 7% 0.0mm\n\nData: Open-Meteo.com
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
